@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Florida Investor Exchange — Founding Cohort</title>
+<meta name="description" content="A Florida-only deal board for wholesalers, built on a verified cash-buyer registry. Reserve a founding spot free — pay nothing until it opens.">
+<style>
+  :root{
+    --ink:#12212b; --ink2:#3d5566; --bg:#f6f4ef; --card:#ffffff;
+    --accent:#0e6b4f; --accent-d:#0a5138; --gold:#c9a227; --line:#e3ded2;
+    --soft:#eef4f1;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{font-family:Georgia,'Times New Roman',serif; background:var(--bg); color:var(--ink); line-height:1.55;}
+  .wrap{max-width:880px; margin:0 auto; padding:0 20px;}
+  header{padding:26px 0 6px; text-align:center;}
+  .brand{font-family:Helvetica,Arial,sans-serif; letter-spacing:.28em; font-size:12px; color:var(--ink2); text-transform:uppercase;}
+  .brand b{color:var(--accent);}
+  h1{font-size:42px; line-height:1.12; margin:14px 0 10px;}
+  h1 .hl{color:var(--accent);}
+  .sub{font-size:19px; color:var(--ink2); max-width:640px; margin:0 auto;}
+  .cta-row{margin:26px 0 8px; text-align:center;}
+  .btn{display:inline-block; background:var(--accent); color:#fff; font-family:Helvetica,Arial,sans-serif;
+       font-size:17px; font-weight:bold; padding:15px 34px; border-radius:8px; text-decoration:none; border:none; cursor:pointer;}
+  .btn:hover{background:var(--accent-d);}
+  .micro{font-family:Helvetica,Arial,sans-serif; font-size:13px; color:var(--ink2); margin-top:10px;}
+  section{padding:34px 0 6px;}
+  h2{font-size:27px; margin-bottom:6px;}
+  .lede{color:var(--ink2); margin-bottom:18px; max-width:680px;}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  @media (max-width:640px){ .grid{grid-template-columns:1fr;} h1{font-size:32px;} }
+  .card{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px 20px;}
+  .card h3{font-size:19px; margin-bottom:2px;}
+  .zone{font-family:Helvetica,Arial,sans-serif; font-size:12.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); margin-bottom:8px;}
+  .card p{font-size:15.5px; color:var(--ink);}
+  .card .contact{margin-top:10px; font-family:Helvetica,Arial,sans-serif; font-size:13px; color:var(--ink2);
+                 background:var(--soft); border-radius:6px; padding:7px 10px;}
+  .sample{position:relative;}
+  .badge{position:absolute; top:14px; right:14px; font-family:Helvetica,Arial,sans-serif; font-size:11px; font-weight:bold;
+         letter-spacing:.12em; color:#7a5b00; background:#f7e7ae; border:1px solid var(--gold); padding:3px 8px; border-radius:20px;}
+  .nums{font-family:Helvetica,Arial,sans-serif; font-size:14.5px; margin-top:8px;}
+  .nums div{display:flex; justify-content:space-between; border-top:1px dashed var(--line); padding:5px 0;}
+  .nums span:first-child{color:var(--ink2);}
+  ul.get{list-style:none;}
+  ul.get li{padding:9px 0 9px 30px; position:relative; border-top:1px solid var(--line); font-size:16.5px;}
+  ul.get li:first-child{border-top:none;}
+  ul.get li::before{content:"✓"; position:absolute; left:2px; color:var(--accent); font-weight:bold;}
+  .steps{display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px;}
+  @media (max-width:640px){ .steps{grid-template-columns:1fr;} }
+  .step{background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px;}
+  .step .n{font-family:Helvetica,Arial,sans-serif; font-weight:bold; color:var(--gold); font-size:13px; letter-spacing:.15em;}
+  .step h3{font-size:17.5px; margin:4px 0 6px;}
+  .step p{font-size:15px; color:var(--ink2);}
+  .honest{background:#fdf6e0; border:1px solid var(--gold); border-radius:10px; padding:18px 22px; font-size:15.5px;}
+  .honest b{color:#7a5b00;}
+  form{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:24px;}
+  label{font-family:Helvetica,Arial,sans-serif; font-size:13.5px; font-weight:bold; display:block; margin:14px 0 5px;}
+  label:first-child{margin-top:0;}
+  input{width:100%; padding:12px; font-size:16px; border:1px solid #c9c2b2; border-radius:7px; font-family:Helvetica,Arial,sans-serif;}
+  .opt{font-weight:normal; color:var(--ink2);}
+  .hidden{display:none;}
+  .ok-box{background:var(--soft); border:1px solid var(--accent); border-radius:12px; padding:26px; text-align:center;}
+  .err{color:#a33; font-family:Helvetica,Arial,sans-serif; font-size:14px; margin-top:10px;}
+  footer{padding:38px 0 30px; text-align:center; color:var(--ink2); font-size:14px;}
+  .es{font-size:13.5px; color:var(--ink2); text-align:center; margin-top:6px;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">Mompe House presents</div>
+    <h1>The Florida Investor Exchange<br><span class="hl">Founding Cohort</span></h1>
+    <p class="sub">A Florida-only deal board for wholesalers, built on a <b>verified cash-buyer registry</b> — not another feed where your deal gets buried in an hour.</p>
+    <div class="cta-row">
+      <a class="btn" href="#reserve">Reserve my free founding spot</a>
+      <div class="micro">10 spots · Reserving is <b>free</b> · No card, no payment link · Founder price locked at $49/mo (regular $79)</div>
+    </div>
+  </header>
+
+  <section>
+    <h2>The registry: real buyers, verified every week</h2>
+    <p class="lede">Every week we mine Florida investor groups for real cash buyers and verify them: who they are, what they buy, where, and how to reach them. It's small and it's real — <b>4 verified buyers today</b>, growing weekly. Founding members get the full registry with direct contact info the day we open.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Ken Wazyniak — Speedy Sale Buyers</h3>
+        <div class="zone">Tampa Bay · Pinellas / Hillsborough / Pasco</div>
+        <p>Single-family homes needing renovation, light to heavy. No condos, no townhomes, no AE flood zones. Fast decisions — proof of funds available.</p>
+        <div class="contact">Direct contact: shared with founding members</div>
+      </div>
+      <div class="card">
+        <h3>Manuel Herrera — End Buyer</h3>
+        <div class="zone">Hardee / Highlands / DeSoto · Wauchula, Arcadia, Sebring</div>
+        <p>Block homes 3/2 to 4/2, built 1970 or newer, 1,000–1,500 sqft, no HOA, up to $250K. Looking for <b>3+ properties this month</b> and asked to be on wholesalers' lists.</p>
+        <div class="contact">Direct contact: shared with founding members</div>
+      </div>
+      <div class="card">
+        <h3>Bargnare Enterprises LLC</h3>
+        <div class="zone">Marion &amp; Volusia + Orlando</div>
+        <p>As-is single-family and small multifamily, any condition — major repairs, probate and pre-foreclosure all fine.</p>
+        <div class="contact">Direct contact: shared with founding members</div>
+      </div>
+      <div class="card">
+        <h3>Kie Seymour</h3>
+        <div class="zone">Marion Oaks · Ocala (Marion County)</div>
+        <p>Vacant residential lots. Quick close through a title company.</p>
+        <div class="contact">Direct contact: shared with founding members</div>
+      </div>
+    </div>
+    <p class="es">Honest note: the registry is statewide today — Tampa Bay, Central Florida and the interior. No Miami-Dade/Broward buyer is in it <i>yet</i>; it grows with every weekly sweep.</p>
+  </section>
+
+  <section>
+    <h2>How deals will look on the board</h2>
+    <p class="lede">No free-text posts. Every deal shows its numbers up front, in front of the buyers whose buy box it matches. These two are <b>format samples</b> — the board opens when the cohort fills.</p>
+    <div class="grid">
+      <div class="card sample">
+        <span class="badge">SAMPLE</span>
+        <h3>SFH 3/2 — Hillsborough County</h3>
+        <div class="zone">Assignable contract · Format preview</div>
+        <div class="nums">
+          <div><span>ARV</span><b>$285,000</b></div>
+          <div><span>Asking (assignment)</span><b>$172,000</b></div>
+          <div><span>Target close</span><b>14 days</b></div>
+          <div><span>Signed contract</span><b>Yes</b></div>
+        </div>
+      </div>
+      <div class="card sample">
+        <span class="badge">SAMPLE</span>
+        <h3>Vacant lot — Marion County</h3>
+        <div class="zone">Assignable contract · Format preview</div>
+        <div class="nums">
+          <div><span>Market value</span><b>$31,000</b></div>
+          <div><span>Asking (assignment)</span><b>$18,500</b></div>
+          <div><span>Target close</span><b>10 days</b></div>
+          <div><span>Signed contract</span><b>Yes</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What founders get</h2>
+    <ul class="get">
+      <li>Full access to the verified cash-buyer registry — buy boxes <b>and direct contacts</b> — the day v1 opens</li>
+      <li>Post your assignable contracts on a structured board in front of those buyers</li>
+      <li><b>Founder price locked at $49/mo</b> (regular $79) for as long as your subscription stays active — no annual contract</li>
+      <li>Your name in the founding cohort — the cup is closed at <b>10 spots</b></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>How this works</h2>
+    <div class="steps">
+      <div class="step"><div class="n">STEP 1</div><h3>Reserve free</h3><p>Name + email. That's it. No card, no payment link, nothing to pay today.</p></div>
+      <div class="step"><div class="n">STEP 2</div><h3>If 10 spots fill by Dec 15, we build it</h3><p>The goal is public: 10 confirmed reservations by <b>December 15, 2026</b>. Hit it and construction starts, founders first.</p></div>
+      <div class="step"><div class="n">STEP 3</div><h3>Pay only when it opens</h3><p>When your access is real, a $10 deposit activates it — credited toward your first founder month. If we never open, you never pay a cent.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="honest">
+      <b>Straight talk:</b> the platform is <b>not built yet</b> — that's the point of this cohort. No guaranteed buyer for your deal, no promised closings, no income claims. If the 10 spots don't fill by Dec 15, nothing gets built, nobody pays anything, and we post the final result in the same Facebook groups either way. Built by Mompe House (Miami) — the same team behind the free Deal Decision Engine some of you have used in the groups.
+    </div>
+  </section>
+
+  <section id="reserve">
+    <h2>Reserve your founding spot — free</h2>
+    <p class="lede">Leave your name and email. We'll hold your spot and write to you at every step: when the cohort fills, when we open, and if it doesn't fill.</p>
+
+    <form id="form-reserva">
+      <label for="nombre">Full name</label>
+      <input id="nombre" name="nombre" type="text" required autocomplete="name">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required autocomplete="email">
+      <label for="zona">Where do you wholesale? <span class="opt">(optional — county or area)</span></label>
+      <input id="zona" name="zona" type="text">
+      <div style="margin-top:20px; text-align:center;">
+        <button class="btn" type="submit">Hold my spot — free</button>
+        <div class="micro">No payment today. The $10 deposit only exists at opening, if we open.</div>
+      </div>
+      <div class="err hidden" id="err-reserva">Something went wrong sending that. Please try again in a moment.</div>
+    </form>
+
+    <div class="ok-box hidden" id="vista-confirmar">
+      <h2 style="margin-bottom:8px;">One last tap — confirm your spot</h2>
+      <p style="color:var(--ink2); max-width:520px; margin:0 auto 18px;">So we know the email is really yours, confirm your reservation. Only confirmed spots count toward the 10.</p>
+      <button class="btn" id="btn-confirmar" type="button">Confirm my founding spot</button>
+      <div class="err hidden" id="err-confirmar">Something went wrong confirming. Please try again in a moment.</div>
+    </div>
+
+    <div class="ok-box hidden" id="vista-confirmado">
+      <h2 style="margin-bottom:8px;">You're in the founding cohort list ✓</h2>
+      <p style="color:var(--ink2); max-width:520px; margin:0 auto;">Your spot is held — free. Watch your inbox: we'll write when the cohort fills and when the board opens. If it doesn't fill by Dec 15, your reservation simply lapses and you pay nothing, ever.</p>
+    </div>
+  </section>
+
+  <footer>
+    Mompe House · Miami, Florida · Florida Investor Exchange — founding cohort test, Dec 1–15, 2026<br>
+    ¿Prefieres español? Escríbenos y te atendemos en español.
+  </footer>
+
+</div>
+<script>
+  var ENDPOINT = "https://formsubmit.co/ajax/pelaezcourier@gmail.com";
+  var datos = {};
+  function enviar(payload){
+    return fetch(ENDPOINT, {
+      method: "POST",
+      headers: {"Content-Type": "application/json", "Accept": "application/json"},
+      body: JSON.stringify(payload)
+    }).then(function(r){ if(!r.ok) throw new Error("send failed"); return r.json(); });
+  }
+  document.getElementById("form-reserva").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    datos = {
+      nombre: document.getElementById("nombre").value.trim(),
+      email: document.getElementById("email").value.trim(),
+      zona: document.getElementById("zona").value.trim()
+    };
+    enviar({
+      _subject: "EXCHANGE RESERVA",
+      nombre: datos.nombre, email: datos.email, zona: datos.zona,
+      origen: "vitrina florida-investor-exchange"
+    }).then(function(){
+      document.getElementById("form-reserva").classList.add("hidden");
+      document.getElementById("vista-confirmar").classList.remove("hidden");
+      document.getElementById("vista-confirmar").scrollIntoView({behavior:"smooth"});
+    }).catch(function(){
+      document.getElementById("err-reserva").classList.remove("hidden");
+    });
+  });
+  document.getElementById("btn-confirmar").addEventListener("click", function(){
+    enviar({
+      _subject: "EXCHANGE CONFIRMACION",
+      nombre: datos.nombre, email: datos.email, zona: datos.zona,
+      origen: "vitrina florida-investor-exchange"
+    }).then(function(){
+      document.getElementById("vista-confirmar").classList.add("hidden");
+      document.getElementById("vista-confirmado").classList.remove("hidden");
+      document.getElementById("vista-confirmado").scrollIntoView({behavior:"smooth"});
+    }).catch(function(){
+      document.getElementById("err-confirmar").classList.remove("hidden");
+    });
+  });
+</script>
+</body>
+</html>
