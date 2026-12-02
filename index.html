@@ -177,7 +177,7 @@
       <label for="zona">Where do you wholesale? <span class="opt">(optional — county or area)</span></label>
       <input id="zona" name="zona" type="text">
       <div style="margin-top:20px; text-align:center;">
-        <button class="btn" type="submit">Hold my spot — free</button>
+        <button class="btn" type="submit" id="btn-reserva">Hold my spot — free</button>
         <div class="micro">No payment today. The $10 deposit only exists at opening, if we open.</div>
       </div>
       <div class="err hidden" id="err-reserva">Something went wrong sending that. Please try again in a moment.</div>
@@ -219,6 +219,8 @@
       email: document.getElementById("email").value.trim(),
       zona: document.getElementById("zona").value.trim()
     };
+    var b = document.getElementById("btn-reserva");
+    b.disabled = true; b.textContent = "Sending… one moment";
     enviar({
       _subject: "EXCHANGE RESERVA",
       nombre: datos.nombre, email: datos.email, zona: datos.zona,
@@ -228,10 +230,13 @@
       document.getElementById("vista-confirmar").classList.remove("hidden");
       document.getElementById("vista-confirmar").scrollIntoView({behavior:"smooth"});
     }).catch(function(){
+      b.disabled = false; b.textContent = "Hold my spot — free";
       document.getElementById("err-reserva").classList.remove("hidden");
     });
   });
   document.getElementById("btn-confirmar").addEventListener("click", function(){
+    var bc = document.getElementById("btn-confirmar");
+    bc.disabled = true; bc.textContent = "Confirming… one moment";
     enviar({
       _subject: "EXCHANGE CONFIRMACION",
       nombre: datos.nombre, email: datos.email, zona: datos.zona,
@@ -241,6 +246,7 @@
       document.getElementById("vista-confirmado").classList.remove("hidden");
       document.getElementById("vista-confirmado").scrollIntoView({behavior:"smooth"});
     }).catch(function(){
+      bc.disabled = false; bc.textContent = "Confirm my founding spot";
       document.getElementById("err-confirmar").classList.remove("hidden");
     });
   });
